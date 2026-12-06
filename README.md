@@ -118,3 +118,7 @@ Here are the data science and data analytics tools I use efficiently
 
 </div>
 
+
+
+## 🎓 **Certification**
+<img width="400" height="400" alt="NVIDIA Badge" src="https://github.com/user-attachments/assets/8d793df6-c3ac-4fee-9164-e8401b8722a7" />
